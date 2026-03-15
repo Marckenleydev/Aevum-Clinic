@@ -1,0 +1,190 @@
+export const DOCTORS = [
+  {
+    id: "dr-eleanor-voss",
+    name: "Dr. Eleanor Voss",
+    specialty: "Cardiology",
+    title: "Senior Cardiologist",
+    experience: "18 years",
+    avatar: "EV",
+    bio: "Pioneering interventional techniques with a patient-first approach.",
+    slots: ["09:00","09:30","10:00","11:00","11:30","14:00","15:00","16:30"],
+  },
+  {
+    id: "dr-marcus-chen",
+    name: "Dr. Marcus Chen",
+    specialty: "Neurology",
+    title: "Lead Neurologist",
+    experience: "14 years",
+    avatar: "MC",
+    bio: "Specialist in complex neurological disorders and precision diagnostics.",
+    slots: ["08:30","09:00","10:30","11:00","13:30","14:00","15:30","17:00"],
+  },
+  {
+    id: "dr-amara-osei",
+    name: "Dr. Amara Osei",
+    specialty: "Dermatology",
+    title: "Consultant Dermatologist",
+    experience: "11 years",
+    avatar: "AO",
+    bio: "Expert in aesthetic and medical dermatology with global training.",
+    slots: ["09:00","10:00","11:00","12:00","14:00","15:00","16:00","17:00"],
+  },
+  {
+    id: "dr-james-whitfield",
+    name: "Dr. James Whitfield",
+    specialty: "Orthopedics",
+    title: "Orthopedic Surgeon",
+    experience: "22 years",
+    avatar: "JW",
+    bio: "World-renowned for minimally invasive joint replacement procedures.",
+    slots: ["08:00","09:00","10:00","11:30","13:00","14:30","16:00"],
+  },
+  {
+    id: "dr-sofia-lindqvist",
+    name: "Dr. Sofia Lindqvist",
+    specialty: "Ophthalmology",
+    title: "Eye Surgeon",
+    experience: "9 years",
+    avatar: "SL",
+    bio: "Specializing in advanced refractive and cataract surgery techniques.",
+    slots: ["09:30","10:30","11:30","13:00","14:00","15:30","16:30"],
+  },
+  {
+    id: "dr-rahul-mehta",
+    name: "Dr. Rahul Mehta",
+    specialty: "Internal Medicine",
+    title: "Internist & Diagnostician",
+    experience: "16 years",
+    avatar: "RM",
+    bio: "Holistic diagnostician focused on preventive and precision medicine.",
+    slots: ["08:00","09:00","10:30","11:00","14:00","15:00","16:00","17:00"],
+  },
+];
+export const STATS = [
+  { value: "18+", label: "Specialist Physicians" },
+  { value: "98%", label: "Patient Satisfaction" },
+  { value: "40k", label: "Patients Served" },
+  { value: "24h", label: "Priority Support" },
+];
+export const SERVICES = [
+  {
+    icon: "◈",
+    title: "Executive Health Screening",
+    desc: "Comprehensive annual diagnostics with personalised reporting — all in a single visit.",
+  },
+  {
+    icon: "◎",
+    title: "Specialist Consultations",
+    desc: "Direct access to senior consultants with same-week appointments available.",
+  },
+  {
+    icon: "◉",
+    title: "Preventive Medicine",
+    desc: "Evidence-based longevity and prevention programmes tailored to your biology.",
+  },
+  {
+    icon: "◐",
+    title: "Precision Diagnostics",
+    desc: "Advanced genomic and biomarker analysis for proactive health management.",
+  },
+];
+
+
+export const MILESTONES = [
+  { year: "2015", title: "Founded", desc: "Established by Dr. Alia Al Hashimi with a vision for truly patient-centred private medicine in the heart of Dubai." },
+  { year: "2018", title: "Expanded", desc: "Opened our flagship Jumeirah clinic and grew to 12 specialist disciplines." },
+  { year: "2021", title: "Accredited", desc: "Achieved Dubai Health Authority 'Outstanding' rating — the highest designation in UAE healthcare." },
+  { year: "2023", title: "Innovation", desc: "Launched the Aevum Precision Medicine Lab, pioneering genomic diagnostics in the region." },
+  { year: "2024", title: "Today", desc: "24 specialists, 15,000+ patients, and an unwavering commitment to excellence." },
+];
+
+export const VALUES = [
+  { symbol: "I", title: "Integrity", desc: "Clinical decisions made purely in the interest of the patient, without influence." },
+  { symbol: "II", title: "Precision", desc: "Diagnostic rigour and evidence-based treatment — no shortcuts, no guesswork." },
+  { symbol: "III", title: "Discretion", desc: "Absolute confidentiality and respect for patient privacy in every interaction." },
+  { symbol: "IV", title: "Excellence", desc: "World-class outcomes through continuous learning and clinical innovation." },
+];
+
+
+export const SERVICESClient = [
+  {
+    id: "executive",
+    code: "01",
+    title: "Executive Health Screening",
+    tagline: "Complete clarity on your health, in a single day.",
+    icon: "◈",
+    color: "#4F9CD9",
+    desc: "Our flagship full-body assessment is designed for those who refuse to leave anything to chance. In one comprehensive visit, our team conducts cardiology, neurology, metabolic, and oncological assessments — delivering a complete picture of your health with a personalised action plan.",
+    includes: ["Full blood panel with 80+ biomarkers", "Cardiac stress testing & echo", "Full-body MRI screening", "Cognitive function assessment", "Personalised physician debrief", "12-month monitoring plan"],
+    duration: "Full day",
+    from: "AED 15,000",
+  },
+  {
+    id: "specialist",
+    code: "02",
+    title: "Specialist Consultations",
+    tagline: "Direct access to world-class expertise.",
+    icon: "◎",
+    color: "#2C6B9E",
+    desc: "Skip the referral queue. Book directly with any of our 24 specialist consultants, with appointments available within days. Each consultation includes full case review, bespoke diagnostics, and a clear, evidence-based treatment plan.",
+    includes: ["Same-week appointments", "Full medical history review", "On-site diagnostics", "Detailed written report", "Follow-up coordination", "Second opinion service"],
+    duration: "60–90 min",
+    from: "AED 1,500",
+  },
+  {
+    id: "preventive",
+    code: "03",
+    title: "Preventive Medicine",
+    tagline: "Optimise for the decades ahead.",
+    icon: "◉",
+    color: "#7EB9E8",
+    desc: "Our preventive medicine programme takes a proactive, longitudinal approach to health. Through regular assessments, lifestyle medicine, and precision interventions, we help you build resilience against disease and maintain peak function across your lifespan.",
+    includes: ["Annual comprehensive assessment", "Metabolic & hormonal profiling", "Nutrition & sleep optimisation", "Longevity biomarker tracking", "Mental performance protocol", "Quarterly check-ins"],
+    duration: "Ongoing",
+    from: "AED 9,500/yr",
+  },
+  {
+    id: "precision",
+    code: "04",
+    title: "Precision Diagnostics",
+    tagline: "Answers that go deeper than symptoms.",
+    icon: "◐",
+    color: "#3A7EB5",
+    desc: "Leveraging the latest in genomic medicine, advanced imaging, and multi-omics analysis, our diagnostics suite delivers insights unavailable anywhere else. Ideal for complex, unresolved cases and patients seeking the deepest possible understanding of their health.",
+    includes: ["Whole genome sequencing", "Proteomics & metabolomics", "Advanced neuroimaging", "Liquid biopsy cancer screening", "Pharmacogenomics panel", "Expert interpretation session"],
+    duration: "2–3 weeks",
+    from: "AED 20,000",
+  },
+  {
+    id: "aesthetics",
+    code: "05",
+    title: "Aesthetic Medicine",
+    tagline: "Evidence-based rejuvenation, artfully delivered.",
+    icon: "◇",
+    color: "#9AB0D4",
+    desc: "Our aesthetic department is led by dermatologists and plastic surgeons whose approach is rooted in medicine, not trend. We offer a curated range of proven treatments — from regenerative injectables to medical-grade laser — with outcomes that are subtle, natural, and lasting.",
+    includes: ["Medical skin analysis", "Injectable treatments", "Laser & energy devices", "Regenerative PRP therapy", "Body sculpting", "Bespoke skincare protocol"],
+    duration: "Varies",
+    from: "AED 2,000",
+  },
+  {
+    id: "mental",
+    code: "06",
+    title: "Mental Health & Wellness",
+    tagline: "Your mind deserves the same precision as your body.",
+    icon: "◑",
+    color: "#5A6F9C",
+    desc: "Aevum's mental health service bridges psychiatry, psychology, and lifestyle medicine. Whether you're navigating acute challenges or seeking to optimise cognitive performance and emotional resilience, our consultants provide deeply personalised, evidence-based support.",
+    includes: ["Psychiatric assessment", "Neuropsychological testing", "CBT & therapy referrals", "Pharmacological review", "Executive burnout programme", "Sleep & stress medicine"],
+    duration: "60 min",
+    from: "AED 1,600",
+  },
+];
+
+export const PROCESS = [
+  { n: "01", title: "Book Online", desc: "Choose your service and preferred specialist. Appointments confirmed within 2 hours." },
+  { n: "02", title: "Pre-Visit Intake", desc: "Complete your medical history securely online. We review it before you arrive." },
+  { n: "03", title: "Your Consultation", desc: "Unhurried, expert care in our discreet, beautifully appointed Jumeirah clinic." },
+  { n: "04", title: "Personalised Plan", desc: "A detailed report and clear action plan delivered within 24 hours of your visit." },
+];
+export const SPECIALTIES = [...new Set(DOCTORS.map(d => d.specialty))];

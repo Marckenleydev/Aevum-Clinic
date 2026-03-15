@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@300;400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0A121C;      /* Deep navy blue - replaced #0A0C0B */
+--color-forest-950: #051220;    /* Darkest navy - replaced #020805 */
+--color-forest-900: #0A1A2E;    /* Deep blue - replaced #051409 */
+--color-forest-800: #123456;    /* Rich navy - replaced #0D2B14 */
+--color-forest-700: #1A4972;    /* Medium-deep blue - replaced #154022 */
+--color-forest-600: #235B8F;    /* Vibrant blue - replaced #1E5A30 */
+--color-forest-500: #2C6B9E;    /* Primary blue - replaced #267540 */
+--color-forest-400: #3A7EB5;    /* Medium blue - replaced #3A9B5A */
+--color-forest-300: #4F9CD9;    /* Light blue - replaced #5CBD7A */
+--color-forest-200: #7EB9E8;    /* Soft blue - replaced #8ED4A4 */
+--color-forest-100: #C2D9F0;    /* Very light blue - replaced #C2EAD0 */
+--color-forest-50: #E6F0FA;     /* Almost white blue - replaced #EAF7EF */
+
+--color-gold-900: #1A2845;      /* Deep navy-gold - replaced #3D2A00 */
+--color-gold-800: #2A3B60;      /* Dark slate blue - replaced #7A5500 */
+--color-gold-700: #3D507A;      /* Muted blue - replaced #B88000 */
+--color-gold-600: #5A6F9C;      /* Steel blue - replaced #D4960A */
+--color-gold-500: #7A8FBC;      /* Periwinkle blue - replaced #E8A80F */
+--color-gold-400: #9AB0D4;      /* Light periwinkle - replaced #F0BC3A */
+--color-gold-300: #BCCCE8;      /* Very light periwinkle - replaced #F5CE6A */
+--color-gold-200: #D6E0F2;      /* Pale blue - replaced #FAE0A0 */
+--color-gold-100: #EAF0FA;      /* Off-white blue - replaced #FDF0D0 */
+--color-gold-50: #F5F8FF;       /* Almost white with blue tint - replaced #FEFBF0 */
+
+--color-ivory: #F0F5FA;         /* Cool off-white - replaced #F5F2EC */
+--color-charcoal: #1A2634;      /* Dark blue-gray - replaced #1C1F1D */
+  
+  --font-family-display: 'Cormorant Garamond', Georgia, serif;
+  --font-family-body: 'DM Sans', system-ui, sans-serif;
+  --font-family-mono: 'DM Mono', monospace;
+  
+  --background-image-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+:root {
+  --font-display: 'Cormorant Garamond';
+  --font-body: 'DM Sans';
+  --font-mono: 'DM Mono';
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: #0A0C0B;
+  color: var(--foreground);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+   -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+
+
+html,
+body {
+ 
+
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
